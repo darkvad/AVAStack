@@ -172,17 +172,23 @@ parlent aux vraies DLL constructeurs).
 - Les limites de la version courante sont listées franchement à la fin de
   [`INSTALLATION.md`](INSTALLATION.md) § 8.
 
-## Licence
+## Licence et composants tiers (Third-Party)
 
-[MIT](LICENSE) pour AVAStack. Les SDK constructeurs de caméras et les
-bibliothèques tierces gardent leurs licences propres et ne sont **pas**
-redistribués par ce dépôt — notamment l'étirement **VeraLux**
-(`veralux_core_headless.py`, extrait de *VeraLux_HyperMetric_Stretch.py* v1.5.2
-de Riccardo Paterniti), sous **GPL-3.0-or-later**. Le catalogue d'objets
-célèbres embarqué est régénéré depuis **OpenNGC** (© Mattia Verga et
-contributeurs, **CC-BY-SA-4.0** — https://github.com/mattiaverga/OpenNGC)
-et les catalogues VizieR **VII/20 / VII/220A / VII/7A** (CC-BY-4.0,
-miroir Harvard) : ces données gardent leurs licences propres.
+### Licence du projet
+Ce projet est distribué sous licence **GNU General Public License v3.0 (GPL-3.0-or-later)** (voir le fichier [LICENSE](LICENSE)), en raison de l'intégration de composants sous licence GPL-3.0. Vous êtes libre de l'utiliser, le modifier et le redistribuer selon les termes de cette licence.
+
+### Crédits et composants tiers
+
+AVAStack intègre ou exploite les ressources suivantes, qui conservent leurs droits d'auteur et licences d'origine :
+
+* **VeraLux (algorithme d'étirement)** — Extrait et adapté depuis *VeraLux HyperMetric Stretch* (v1.5.2), développé par **Riccardo Paterniti** (fichier `veralux_core_headless.py`).
+  * **Licence :** GPL-3.0-or-later.
+* **OpenNGC (catalogue d'objets du ciel profond)** — Utilisé pour générer la base d'objets célèbres embarquée.
+  * **Auteur :** © Mattia Verga et contributeurs ([dépôt GitHub](https://github.com)).
+  * **Licence :** CC-BY-SA-4.0.
+* **Catalogues astronomiques VizieR** — Données issues des catalogues **VII/20**, **VII/220A** et **VII/7A** (via le miroir Harvard).
+  * **Licence :** CC-BY-4.0.
+* **SDK constructeurs de caméras** — Les bibliothèques propriétaires (ZWO, QHY, Player One, Touptek, SVBONY) ne sont **pas redistribuées** dans ce dépôt ni dans les installateurs, et restent soumises aux licences de leurs éditeurs respectifs.
 
 Questions, anomalies, propositions : les **issues** de ce dépôt sont l'endroit
 indiqué — avec, si possible, la version (`barre de titre`), le journal
