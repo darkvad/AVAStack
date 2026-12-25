@@ -14,7 +14,7 @@ l'utilisateur**, sans droits administrateur.
 |---|---|
 | **Plateformes** | Windows 10/11 · Linux · macOS 11+ |
 | **Installation** | [dernière release](https://github.com/darkvad/AVAStack/releases/latest) · guide [`INSTALLATION.md`](INSTALLATION.md) |
-| **Licence** | MIT — les SDK constructeurs de caméras ne sont **pas** redistribués |
+| **Licence** | Licence : GPL-3.0-or-later — les SDK constructeurs de caméras ne sont **pas** redistribués |
 | **Version** | `AVASTACK_VERSION` dans `avastack/__init__.py` (affichée dans la barre de titre) |
 
 ## Sommaire
@@ -27,7 +27,7 @@ l'utilisateur**, sans droits administrateur.
 - [Sauvegardes et traçabilité](#sauvegardes-et-traçabilité)
 - [Qualité : bancs de non-régression](#qualité--bancs-de-non-régression)
 - [Limites connues](#limites-connues)
-- [Licence](#licence)
+- [Licence](#licence-et-composants-tiers-third-party)
 
 ## Le pipeline
 
