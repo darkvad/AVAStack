@@ -189,6 +189,7 @@ AVAStack intègre ou exploite les ressources suivantes, qui conservent leurs dro
 * **Catalogues astronomiques VizieR** — Données issues des catalogues **VII/20**, **VII/220A** et **VII/7A** (via le miroir Harvard).
   * **Licence :** CC-BY-4.0.
 * **SDK constructeurs de caméras** — Les bibliothèques propriétaires (ZWO, QHY, Player One, Touptek, SVBONY) ne sont **pas redistribuées** dans ce dépôt ni dans les installateurs, et restent soumises aux licences de leurs éditeurs respectifs.
+* **Un grand merci à toute l'équipe SIRIL pour leur travail et pour avoir inspiré les parties d'empilement, alignement, photométrie, SPCC notamment. Le code ayant été réalisé presque en totalité par un agent IA avec divers modèles (gratuits ou payants), il est même possible que des parties de codes aient été copiées plutôt que réécrites.
 
 Questions, anomalies, propositions : les **issues** de ce dépôt sont l'endroit
 indiqué — avec, si possible, la version (`barre de titre`), le journal
