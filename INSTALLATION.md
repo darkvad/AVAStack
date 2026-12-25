@@ -27,7 +27,7 @@ de l'application — celui-ci détaille **tous les réglages** de l'interface.
 Les artéfacts portent leur **numéro de version** : deux versions ne s'écrasent
 jamais, et un installateur plus ancien peut rester à côté comme repli.
 
-> Le dépôt est **public** (licence MIT) : la release et ses fichiers sont
+> Le dépôt est **public** (licence GPL-3.0) : la release et ses fichiers sont
 > accessibles à tous, et les empreintes **SHA-256** du tableau ci-dessus
 > permettent de vérifier un téléchargement.
 
@@ -408,7 +408,7 @@ installateur n'écrase une version précédente.
 
 ## 10. Liens utiles
 
-- Dépôt AVAStack : `https://github.com/darkvad/AVAStack` (**public**, licence MIT)
+- Dépôt AVAStack : `https://github.com/darkvad/AVAStack` (**public**, licence GPL-3.0)
 - Siril : `https://siril.org` — scripts officiels : `https://gitlab.com/free-astro/siril-scripts`
 - Base de profils SPCC : `https://gitlab.com/free-astro/siril-spcc-database`
 - Catalogue astrométrique Gaia DR3 de Siril (Zenodo) : enregistrement `14692304`
